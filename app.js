@@ -175,8 +175,8 @@ function renderSystems() {
   const list = state.systemFilter === "all" ? s.items : s.items.filter((x) => x.category === state.systemFilter);
 
   $("#systems-grid").innerHTML = list
-    .map((item) => {
-      const fullSpan = list.length === 3 && !item.repo ? "full-span" : "";
+    .map((item, idx) => {
+      const fullSpan = list.length % 2 === 1 && idx === list.length - 1 ? "full-span" : "";
       const action = item.repo
         ? `<a class="repo-link" href="${esc(item.repo)}" target="_blank" rel="noopener noreferrer">${esc(s.viewRepo)} ↗</a>`
         : `<span class="tag am">${esc(s.privateBadge)}</span>`;
