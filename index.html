@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Peeraphat Phuthong — DevOps, Cloud Infrastructure &amp; Software Engineer</title>
+  <meta name="description" content="Peeraphat Phuthong — DevOps, Cloud Infrastructure & Software Engineer in Bangkok, Thailand. Kubernetes (GKE/RKE2), Terraform AWS, Docker, GitOps, CI/CD, Observability & Java Spring Boot." />
+  <meta name="author" content="Peeraphat Phuthong" />
+
+  <meta property="og:title" content="Peeraphat Phuthong — DevOps, Cloud Infrastructure & Software Engineer" />
+  <meta property="og:description" content="Kubernetes (GKE/RKE2) · Terraform AWS · GitOps · CI/CD · Observability · Java Spring Boot · Bangkok, Thailand" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://peeraphatphuthong.github.io/" />
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/276544468?v=4" />
+
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- TOP CONSOLE NAV -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#overview">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>peeraphat.ops</span>
+        <span class="brand-dim">~/bkk-control-plane</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a id="nav-overview" href="#overview">Overview</a>
+        <a id="nav-pipeline" href="#pipeline">Pipeline</a>
+        <a id="nav-systems" href="#systems">Systems</a>
+        <a id="nav-experience" href="#experience">Experience</a>
+        <a id="nav-stack" href="#stack">Stack</a>
+        <a id="nav-credentials" href="#credentials">Credentials</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button id="cli-open-btn" type="button" class="ctrl-btn accent" title="Focus Interactive Terminal (Ctrl+K)">
+          <span>&gt;_</span>
+          <span id="cli-btn-label">CLI</span>
+        </button>
+        <button id="lang-toggle" type="button" class="ctrl-btn" title="Switch Language (EN / TH)">TH</button>
+        <button id="theme-toggle" type="button" class="ctrl-btn" aria-label="Toggle Theme"></button>
+        <button id="mobile-menu-btn" type="button" class="ctrl-btn mobile-menu-btn" aria-label="Open Navigation">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
+      <a id="m-nav-overview" href="#overview">Overview</a>
+      <a id="m-nav-pipeline" href="#pipeline">Pipeline</a>
+      <a id="m-nav-systems" href="#systems">Systems</a>
+      <a id="m-nav-experience" href="#experience">Experience</a>
+      <a id="m-nav-stack" href="#stack">Stack</a>
+      <a id="m-nav-credentials" href="#credentials">Credentials</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO + LIVE INTERACTIVE TERMINAL -->
+    <section id="overview" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="status-pill">
+            <span class="status-pill-dot" aria-hidden="true"></span>
+            <span id="hero-status">OPEN TO WORK · BANGKOK, TH (UTC+7)</span>
+          </div>
+
+          <div class="hero-identity">
+            <img class="hero-avatar" src="https://avatars.githubusercontent.com/u/276544468?v=4" alt="Peeraphat Phuthong" width="72" height="72" />
+            <div>
+              <h1 id="hero-name" class="hero-name">Peeraphat Phuthong</h1>
+              <div id="hero-roles" class="hero-roles"></div>
+            </div>
+          </div>
+
+          <p id="hero-summary" class="hero-summary"></p>
+
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#systems">
+              <span id="cta-systems">Explore Systems</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </a>
+            <button id="cta-terminal-btn" type="button" class="btn">
+              <span class="mono">&gt;_</span>
+              <span id="cta-terminal">Launch Terminal</span>
+            </button>
+            <button id="cta-copy-btn" type="button" class="btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span id="cta-copy-email">Copy Email</span>
+            </button>
+            <button id="cta-print-btn" type="button" class="btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+              <span id="cta-print">Print Summary</span>
+            </button>
+          </div>
+
+          <div id="metrics-grid" class="metrics-grid"></div>
+        </div>
+
+        <!-- INTERACTIVE SRE CONSOLE -->
+        <div id="terminal-box" class="terminal-window" aria-label="Interactive SRE Terminal">
+          <div class="terminal-bar">
+            <div class="terminal-dots" aria-hidden="true">
+              <span class="t-dot r"></span>
+              <span class="t-dot y"></span>
+              <span class="t-dot g"></span>
+            </div>
+            <div id="term-title" class="terminal-title">peeraphat@bkk-control-plane: ~/profile — zsh</div>
+            <span id="term-badge" class="terminal-badge">INTERACTIVE</span>
+          </div>
+
+          <div id="term-output" class="terminal-body" role="log" aria-live="polite"></div>
+
+          <div class="terminal-input-row">
+            <span class="term-prompt">➜</span>
+            <span class="term-dir">~</span>
+            <input id="term-input" class="terminal-input" type="text" autocomplete="off" spellcheck="false" aria-label="Terminal Command Input" />
+          </div>
+
+          <div id="term-presets" class="terminal-presets"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- // 01 DELIVERY ARCHITECTURE -->
+    <section id="pipeline" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div id="pipeline-tag" class="section-tag">// 01</div>
+            <h2 id="pipeline-title" class="section-title">Delivery Architecture</h2>
+            <p id="pipeline-subtitle" class="section-subtitle"></p>
+          </div>
+        </div>
+
+        <div id="pipeline-track" class="pipeline-track" role="tablist"></div>
+        <div id="stage-inspector" class="stage-inspector" role="tabpanel"></div>
+      </div>
+    </section>
+
+    <!-- // 02 SELECTED SYSTEMS -->
+    <section id="systems" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div id="systems-tag" class="section-tag">// 02</div>
+            <h2 id="systems-title" class="section-title">Selected Systems &amp; Repositories</h2>
+            <p id="systems-subtitle" class="section-subtitle"></p>
+          </div>
+          <div id="system-filters" class="filter-group"></div>
+        </div>
+
+        <div id="systems-grid" class="systems-grid"></div>
+      </div>
+    </section>
+
+    <!-- // 03 PRODUCTION EXPERIENCE -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div id="exp-tag" class="section-tag">// 03</div>
+            <h2 id="exp-title" class="section-title">Production Experience</h2>
+            <p id="exp-subtitle" class="section-subtitle"></p>
+          </div>
+          <div id="exp-tracks" class="filter-group"></div>
+        </div>
+
+        <div id="exp-timeline" class="timeline"></div>
+      </div>
+    </section>
+
+    <!-- // 04 TECHNICAL STACK -->
+    <section id="stack" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div id="stack-tag" class="section-tag">// 04</div>
+            <h2 id="stack-title" class="section-title">Technical Stack Matrix</h2>
+            <p id="stack-subtitle" class="section-subtitle"></p>
+          </div>
+          <div class="stack-search-wrap">
+            <svg class="stack-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input id="stack-search" class="stack-search" type="search" autocomplete="off" aria-label="Filter Technical Stack" />
+          </div>
+        </div>
+
+        <div id="stack-grid" class="stack-grid"></div>
+        <p id="stack-empty" class="mono" style="display:none; color:var(--text-muted); margin-top:14px;"></p>
+      </div>
+    </section>
+
+    <!-- // 05 CREDENTIALS & CONNECT -->
+    <section id="credentials" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div id="cred-tag" class="section-tag">// 05</div>
+            <h2 id="cred-title" class="section-title">Education, Credentials &amp; Connect</h2>
+          </div>
+        </div>
+
+        <div class="cred-grid">
+          <div class="panel-card">
+            <div>
+              <h3 id="edu-heading" class="panel-kicker">EDUCATION</h3>
+              <div id="edu-list"></div>
+            </div>
+            <div>
+              <h3 id="cert-heading" class="panel-kicker">CERTIFICATIONS</h3>
+              <div id="cert-list" class="cert-list"></div>
+            </div>
+            <div id="lang-summary" class="mono" style="font-size:0.78rem; color:var(--text-muted);"></div>
+          </div>
+
+          <div class="panel-card">
+            <div>
+              <h3 id="connect-heading" class="panel-kicker">DIRECT CHANNELS</h3>
+              <p id="connect-note" style="margin:0 0 14px; font-size:0.9rem; color:var(--text-secondary);"></p>
+              <div id="connect-channels" class="connect-channels"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span id="footer-left"></span>
+      <span id="footer-right"></span>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
