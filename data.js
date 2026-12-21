@@ -352,7 +352,7 @@ export const SITE_DATA = {
     },
 
     th: {
-      metaTitle: "พีรพัฒน์ ภูทอง — DevOps, Cloud Infrastructure & Software Engineer",
+      metaTitle: "พีรพัฒน์ ภู่ทอง — DevOps, Cloud Infrastructure & Software Engineer",
       nav: {
         overview: "ภาพรวม",
         pipeline: "สถาปัตยกรรม",
@@ -364,7 +364,7 @@ export const SITE_DATA = {
       },
       hero: {
         status: "พร้อมเริ่มงาน · กรุงเทพมหานคร (UTC+7)",
-        name: "พีรพัฒน์ ภูทอง",
+        name: "พีรพัฒน์ ภู่ทอง",
         roles: ["DevOps Engineer", "Cloud Infrastructure", "Software Engineer"],
         summary:
           "บัณฑิตสาขาเทคโนโลยีดิจิทัลและสารสนเทศ (GPAX 3.91) มีประสบการณ์ทำงานจริงในการดูแลระบบเว็บโปรดักชันกว่า 20+ บริการ ออกแบบ CI/CD และ GitOps, บริหาร Kubernetes (GKE, RKE2), สร้างโครงสร้าง AWS ด้วย Terraform และ Refactor ระบบ Enterprise Java Spring Boot",
@@ -387,7 +387,7 @@ export const SITE_DATA = {
         placeholder: "พิมพ์คำสั่ง... (กด Tab เพื่อเติมคำอัตโนมัติ)",
         welcome: [
           { type: "cmd", text: "cat profile.toml" },
-          { type: "kv", k: "name", v: '"พีรพัฒน์ ภูทอง (Peeraphat Phuthong)"' },
+          { type: "kv", k: "name", v: '"พีรพัฒน์ ภู่ทอง (Peeraphat Phuthong)"' },
           { type: "kv", k: "location", v: '"กรุงเทพมหานคร, ประเทศไทย (UTC+7)"' },
           { type: "kv", k: "education", v: '"วท.บ. เทคโนโลยีดิจิทัลฯ PIM · GPAX 3.91"' },
           { type: "kv", k: "focus", v: '"Kubernetes · Terraform · GitOps · CI/CD · Spring Boot"' },
@@ -689,7 +689,7 @@ export const SITE_DATA = {
         languages: "ภาษา: ไทย (เจ้าของภาษา) · อังกฤษ (CEFR B1)",
       },
       footer: {
-        left: "$ uptime — พีรพัฒน์ ภูทอง · กรุงเทพมหานคร",
+        left: "$ uptime — พีรพัฒน์ ภู่ทอง · กรุงเทพมหานคร",
         right: "สร้างด้วย HTML, CSS & JS · โฮสต์บน GitHub Pages",
       },
     },
