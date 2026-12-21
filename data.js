@@ -410,7 +410,7 @@ export const SITE_DATA = {
             description:
               "พัฒนาแอปพลิเคชันฝั่ง Backend/Frontend พร้อมสร้างอิมเมจ Docker แบบ Multi-Stage ที่รันด้วย non-root user อย่างปลอดภัย",
             practices: [
-              "นำการ Refactor ระบบ Java เดิมสู่องค์กรสถาปัตยกรรม Java Spring Boot ให้แยกโมดูลและดูแลรักษาง่ายขึ้น",
+              "นำการ Refactor ระบบ Java เดิมสู่สถาปัตยกรรมองค์กร Java Spring Boot ให้แยกโมดูลและดูแลรักษาง่ายขึ้น",
               "พัฒนาเว็บและแอปมือถือด้วย React, React Native, Django (Gunicorn) และ Node.js",
               "ทำ Containerization ด้วย Docker และ Docker Compose โดยใช้ non-root UID และ base image ขนาดเล็ก",
             ],

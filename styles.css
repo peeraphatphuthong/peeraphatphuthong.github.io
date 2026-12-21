@@ -30,7 +30,7 @@
   --nav-bg: rgba(11, 14, 20, 0.84);
 
   --font-sans: "Plus Jakarta Sans", "IBM Plex Sans Thai", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-mono: "JetBrains Mono", "IBM Plex Sans Thai", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
   --radius-sm: 6px;
   --radius-md: 10px;
@@ -471,9 +471,10 @@ html[data-theme="light"] .btn-primary {
 
 .terminal-badge {
   font-family: var(--font-mono);
-  font-size: 0.66rem;
+  font-size: 0.72rem;
   font-weight: 700;
-  padding: 2px 8px;
+  line-height: 1.45;
+  padding: 3px 9px;
   border-radius: 4px;
   background: var(--amber-soft);
   border: 1px solid var(--amber-border);
@@ -1373,6 +1374,73 @@ html[data-theme="light"] .btn-primary {
   .term-kv {
     grid-template-columns: 70px 14px minmax(0, 1fr);
   }
+}
+
+/* ==================== THAI TYPOGRAPHY GUARDRAILS ==================== */
+html[lang="th"] body {
+  font-family: "IBM Plex Sans Thai", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.8;
+}
+
+html[lang="th"] .hero-name {
+  font-weight: 700;
+  line-height: 1.42;
+  letter-spacing: 0;
+  padding-top: 2px;
+}
+
+html[lang="th"] .section-title,
+html[lang="th"] .system-name,
+html[lang="th"] .exp-role,
+html[lang="th"] .inspector-title,
+html[lang="th"] .metric-label {
+  font-weight: 700;
+  line-height: 1.45;
+  letter-spacing: 0;
+}
+
+html[lang="th"] .status-pill,
+html[lang="th"] .filter-pill,
+html[lang="th"] .tag,
+html[lang="th"] .repo-link,
+html[lang="th"] .terminal-badge,
+html[lang="th"] .preset-chip {
+  line-height: 1.55;
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+
+html[lang="th"] .btn {
+  height: auto;
+  min-height: 42px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  line-height: 1.5;
+}
+
+html[lang="th"] .terminal-bar {
+  height: auto;
+  min-height: 42px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+}
+
+html[lang="th"] .terminal-body {
+  font-size: 0.84rem;
+  line-height: 1.8;
+}
+
+html[lang="th"] .terminal-input {
+  line-height: 1.7;
+  padding: 2px 0;
+}
+
+html[lang="th"] .metric-sub,
+html[lang="th"] .topo-node-detail,
+html[lang="th"] .inspector-kicker,
+html[lang="th"] .topology-title,
+html[lang="th"] .panel-kicker {
+  line-height: 1.65;
 }
 
 /* ==================== PRINT STYLESHEET ==================== */
