@@ -480,37 +480,7 @@
       color: var(--card);
     }
 
-    /* Small Paper Slip Note */
-    .note-slip {
-      display: none;
-      background: var(--card);
-      border-left: 2px solid var(--crimson);
-      border-top: 1px solid var(--hairline);
-      border-right: 1px solid var(--hairline);
-      border-bottom: 1px solid var(--hairline);
-      padding: 16px 20px;
-      margin-bottom: 14px;
-      animation: fadeSlide 0.36s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .note-slip.show { display: block; }
-    @keyframes fadeSlide {
-      from { opacity: 0; transform: translateY(8px); }
-      to   { opacity: 1; transform: translateY(0); }
-    }
-    .note-kicker {
-      font-family: 'IBM Plex Mono', monospace;
-      font-size: 0.68rem;
-      letter-spacing: 0.15em;
-      color: var(--crimson);
-      text-transform: uppercase;
-      margin-bottom: 6px;
-    }
-    .note-copy {
-      font-family: 'Noto Serif Thai', serif;
-      font-size: 0.94rem;
-      line-height: 1.82;
-      color: var(--ink-soft);
-    }
+    /* Small paper slip removed for cleaner editorial finish */
 
     .quiet-hint {
       font-size: 0.78rem;
@@ -618,13 +588,7 @@
 
         <div class="controls">
           <button class="btn-editorial accent" id="sparkBtn" type="button">จุดดอกไม้ไฟฉลอง</button>
-          <button class="btn-editorial" id="noteBtn" type="button">เปิดโน้ตใบเล็ก (1/4)</button>
         </div>
-
-        <aside class="note-slip" id="noteSlip" aria-live="polite">
-          <div class="note-kicker" id="noteKicker">Note 01</div>
-          <p class="note-copy" id="noteCopy"></p>
-        </aside>
 
         <p class="quiet-hint">แตะพื้นที่ว่างตรงไหนก็ได้เพื่อจุดประกายดอกไม้ไฟเพิ่ม</p>
       </section>
@@ -813,18 +777,6 @@
     const main = document.getElementById('main');
     const openBtn = document.getElementById('openBtn');
     const sparkBtn = document.getElementById('sparkBtn');
-    const noteBtn = document.getElementById('noteBtn');
-    const noteSlip = document.getElementById('noteSlip');
-    const noteKicker = document.getElementById('noteKicker');
-    const noteCopy = document.getElementById('noteCopy');
-
-    const notes = [
-      { id: 'Note 01 / 04', text: 'ขอให้ปี 2027 มีวันสบายๆ ที่พี่ฟ้าไม่ต้องรีบ ไม่ต้องกังวล และได้พักใจอย่างเต็มที่เยอะๆ เลยนะครับ' },
-      { id: 'Note 02 / 04', text: 'ขอให้ทุกเรื่องที่พี่ฟ้าตั้งใจทำอยู่ตอนนี้ค่อยๆ ลงตัวและออกมาดีกว่าที่หวังไว้เสมอ' },
-      { id: 'Note 03 / 04', text: 'ขอให้เจอแต่คนน่ารักๆ รอบตัว มีเสียงหัวเราะและของอร่อยคอยเยียวยาในทุกวันที่เหนื่อยนะครับ' },
-      { id: 'Note 04 / 04', text: 'สวัสดีปีใหม่ 2027 อีกครั้งนะครับพี่ฟ้า — ขอให้ปีนี้เป็นปีที่ดีมากๆ ของ P\'Fah เลย' }
-    ];
-    let noteIdx = 0;
 
     openBtn.addEventListener('click', (e) => {
       e.stopPropagation();
@@ -838,19 +790,6 @@
     sparkBtn.addEventListener('click', (e) => {
       e.stopPropagation();
       burstTriple();
-    });
-
-    noteBtn.addEventListener('click', (e) => {
-      e.stopPropagation();
-      const item = notes[noteIdx % notes.length];
-      noteIdx++;
-      noteKicker.textContent = item.id;
-      noteCopy.textContent = item.text;
-      noteBtn.textContent = `เปิดโน้ตใบเล็ก (${(noteIdx % notes.length) + 1}/${notes.length})`;
-      noteSlip.classList.remove('show');
-      void noteSlip.offsetWidth;
-      noteSlip.classList.add('show');
-      playDelicateTick(720);
     });
 
     document.addEventListener('click', (e) => {
